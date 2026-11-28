@@ -1,0 +1,50 @@
+"""All paths are relative to this file, never the shell working directory."""
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+VIDEO_PATH = ROOT / 'data/drive-download-20261127T191426Z-1-001/gettyimages-1143561410-640_adpp.mp4'
+OUTPUT_DIR = ROOT / 'outputs'
+OUTPUT_VIDEO = OUTPUT_DIR / 'annotated_video.mp4'
+FACES_DIR = OUTPUT_DIR / 'faces'
+PERSON_MODEL = ROOT / 'models/yolo11n.pt'
+FACE_MODEL = ROOT / 'models/buffalo_sc/det_500m.onnx'
+PERSON_CONFIDENCE = 0.35
+TRACKER_CONFIG = 'bytetrack.yaml'
+TRACK_LOW_THRESHOLD = 0.10
+TRACK_BUFFER = 30
+DEVICE = 'auto'
+PERSON_INPUT_SIZE = 960
+FACE_INPUT_SIZE = 640
+INFERENCE_THREADS = 4
+FACE_DETECTION_CONFIDENCE = 0.60
+FACE_NMS_IOU = 0.4
+MIN_FACE_WIDTH = 50
+MIN_FACE_HEIGHT = 50
+FACE_SAMPLE_INTERVAL = 3
+MIN_SHARPNESS = 35.0  # Laplacian variance after standardizing to 64 x 64
+SHARPNESS_REFERENCE = 600.0
+RESOLUTION_REFERENCE = 150.0
+MIN_BRIGHTNESS = 35
+MAX_BRIGHTNESS = 225
+MAX_CLIPPED_FRACTION = 0.40
+MIN_FACE_VISIBILITY = 0.95
+MAX_POSE_ASYMMETRY = 0.75  # five-landmark proxy, NOT degrees
+MAX_ROLL_DEGREES = 40
+QUALITY_WEIGHTS = dict(sharpness=0.30, resolution=0.25, pose=0.20,
+                       lighting=0.15, visibility=0.10)
+MAX_BEST_FACES = 5
+CANDIDATE_BUFFER_SIZE = 40
+MIN_TRACK_OBSERVATIONS = 3
+MIN_IMAGE_TIME_GAP = 0.4
+MIN_HASH_DISTANCE = 5
+FACE_CROP_PADDING = 0.08
+IMAGE_FORMAT = '.jpg'
+SUPPORTED_IMAGE_FORMATS = ('.jpg', '.png')
+JPEG_QUALITY = 95
+SHOW_PREVIEW = False
+PREVIEW_WIDTH = 960
+SAVE_ANNOTATED_VIDEO = True
+SAVE_FACE_IMAGES = True
+VIDEO_CODEC = 'mp4v'
+FALLBACK_FPS = 25.0
+RETENTION_DAYS = 7

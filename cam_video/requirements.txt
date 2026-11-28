@@ -1,0 +1,15 @@
+ultralytics>=8.2
+opencv-python>=4.8
+numpy>=1.24
+torch>=2.0
+torchvision>=0.15
+scipy>=1.10
+# torchreid is intentionally NOT pinned here: the pipeline prefers OSNet
+# weights via torch.hub (KaiyangZhou/deep-person-reid) at runtime, and falls
+# back to a built-in appearance descriptor when offline. If you want the
+# torchreid package explicitly, install it separately:
+#   pip install torchreid
+# Pretrained weights downloaded automatically on first run (needs internet once):
+#   - YOLO: yolov8n.pt (auto-downloaded by ultralytics)
+#   - OSNet: osnet_x1_0 via torch.hub (auto-downloaded); without internet the
+#     fallback-histogram-512 backend is used instead.

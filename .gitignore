@@ -1,0 +1,49 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local credentials and machine configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+.aws/
+.codex/
+.agents/
+.vscode/
+.idea/
+
+# Local datasets, identity metadata, and generated results
+data/
+/data_audit/
+/unified_dataset/*
+!/unified_dataset/README.txt
+outputs/
+/videos/
+/Code/result.json
+*.db
+*.sqlite*
+*.log
+
+# Downloaded weights, media, and incomplete downloads
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.part
+
+# Operating system files
+Thumbs.db
+.DS_Store
